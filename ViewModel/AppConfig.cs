@@ -115,6 +115,22 @@ namespace GeekDesk.ViewModel
 
         private ObservableCollection<GradientBGParam> customBGParams; //自定义纯色背景
 
+        private bool? wheelSwitchMenu = true; //滚轮触界切换菜单
+
+
+        public bool? WheelSwitchMenu
+        {
+            get
+            {
+                if (wheelSwitchMenu == null) wheelSwitchMenu = true;
+                return wheelSwitchMenu;
+            }
+            set
+            {
+                wheelSwitchMenu = value;
+                OnPropertyChanged("WheelSwitchMenu");
+            }
+        }
 
         public ObservableCollection<GradientBGParam> CustomBGParams
         {

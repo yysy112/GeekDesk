@@ -52,6 +52,11 @@
             </hc:UniformSpacingPanel>
 
             <hc:UniformSpacingPanel Spacing="10" Margin="10,5,0,0" Grid.ColumnSpan="4">
+                <CheckBox Style="{StaticResource MyCheckBoxStyle}"
+                          Content="滚轮触界切换菜单" IsChecked="{Binding WheelSwitchMenu}"/>
+            </hc:UniformSpacingPanel>
+
+            <hc:UniformSpacingPanel Spacing="10" Margin="10,5,0,0" Grid.ColumnSpan="4">
                 <CheckBox Style="{StaticResource MyCheckBoxStyle}" 
                           Content="贴边隐藏" IsChecked="{Binding MarginHide}"
                           Click="MarginHide_Changed"/>

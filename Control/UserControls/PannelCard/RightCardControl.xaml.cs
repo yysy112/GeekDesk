@@ -645,8 +645,8 @@ namespace GeekDesk.Control.UserControls.PannelCard
                 }).Start();
             }
 
-            //修改菜单时不切换菜单
-            if (RunTimeStatus.IS_MENU_EDIT) return;
+            //修改菜单或关闭滚轮触界切换时不切换菜单
+            if (RunTimeStatus.IS_MENU_EDIT || appData.AppConfig.WheelSwitchMenu == false) return;
 
 
             //切换菜单
